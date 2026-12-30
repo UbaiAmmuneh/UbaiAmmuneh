@@ -2,29 +2,29 @@
 
 # Hey, I'm Ubai 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=2EA043&center=true&vCenter=true&width=620&lines=Software+architect+%C2%B7+full+stack+engineer;AI+developer+%C2%B7+multi-agent+systems;CI%2FCD+legend+%C2%B7+green+pipelines+only;Web%2C+iOS%2C+Android%2C+Flutter+%26+React+Native" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=2EA043&center=true&vCenter=true&width=620&lines=Software+architect+%C2%B7+full+stack+engineer;AI+engineer+%C2%B7+multi-agent+systems;CI%2FCD+expert+%C2%B7+green+pipelines+only;Every+platform.+Every+layer.+Any+language." alt="Typing intro" />
 
 </div>
 
 ### 🧭 About me
 
-- 🏛️ **Software architect** in **fintech**, designing embeddable **web and mobile SDKs** that run inside banking apps, along with the contracts, design systems and integration layers that keep them stable across every platform.
-- 🧱 **Full stack engineer** from UI to infrastructure: React + TypeScript, Node, Java services, and native iOS, Android, Flutter and React Native integrations.
-- 🤖 **AI developer** building multi-agent workflows: agent orchestration, hooks, plugins and verification loops for Claude Code.
-- 🚦 **CI legend**: release pipelines, performance budgets (Lighthouse CI), accessibility gates, SBOMs and dependency automation. If it's not enforced in CI, it doesn't exist.
-- 🧪 Quality across the whole test pyramid, from unit tests to **E2E on browsers and real devices** (Playwright, Appium).
-- 🌍 Building apps that work in **English and Arabic (RTL)**.
+- 🏛️ **Software architect** in **fintech**, crafting the **web and mobile SDKs** that bring banking apps to life, and the contracts, design systems and integration layers that keep them rock-solid on every platform.
+- 🧱 **Full stack engineer** at home in every layer, from pixel-perfect UI to infrastructure, across web, backend, native and cross-platform mobile.
+- 🤖 **AI engineer** building teams of agents that plan, build, review and verify each other's work, turning ambitious ideas into shipped software at remarkable speed.
+- 🚦 **CI/CD expert** behind pipelines that let nothing slip through: performance, accessibility, security and releases, all automated. If it's not enforced in CI, it doesn't exist.
+- 🧪 **Relentless about quality** across the whole test pyramid, from the smallest unit test to full end-to-end runs on browsers and real devices.
+- 🌍 Creator of **multi-lingual** apps that feel native to everyone, wherever they are and whichever way they read.
 
 ### 🛠️ Projects
 
 | | Project | What it is | Stack |
 |---|---|---|---|
-| 🎼 | **[Maestro](https://github.com/UbaiAmmuneh/maestro)** | Tiered multi-agent orchestration for Claude Code: the expensive model plans and verifies, cheaper models do the work. | Claude Code plugin |
-| ♟️ | **[Tabiya](https://github.com/UbaiAmmuneh/tabiya)** | An offline chess teacher for iOS and Android: 54 opening courses with the reason behind every move, 20 bot levels, 121 lessons and 99,586 puzzles. | Flutter · Stockfish · Maia · SQLite |
-| 🐾 | **Furrminal** | Desktop pets that watch your Claude Code sessions and react live as they think, work, finish or get stuck. | Swift · AppKit · SwiftUI |
-| 🐑 | **Raai · راعي** | An offline, Arabic-first sheep farm manager built for farmers with little phone experience: herd, breeding, health, money. | Expo · React Native · SQLite |
-| 🌅 | **Daytide** | Nutrition, training and habit planning app for iOS and Android, in English and Arabic. | Expo · Skia · Reanimated · Drizzle |
-| 🏋️ | **Cut Tracker** | Personal diet, training and health tracker where the plan is data, not code. | Expo · SQLite · Google Drive |
+| 🎼 | **[Maestro](https://github.com/UbaiAmmuneh/maestro)** | A full AI engineering team in one plugin: the strongest model conducts, faster models play their parts, and nothing ships unverified. | Claude Code plugin |
+| ♟️ | **[Tabiya](https://github.com/UbaiAmmuneh/tabiya)** | A complete chess academy in your pocket, fully offline: rich opening courses that explain every move, bots for every level, and a colossal library of lessons and puzzles. | Flutter · Stockfish · Maia · SQLite |
+| 🐾 | **Furrminal** | Desktop pets that bring your coding sessions to life, reacting in real time as your AI agents think, work, finish or get stuck. | Swift · AppKit · SwiftUI |
+| 🐑 | **Raai** | An entire farm run from one phone: a multi-lingual, fully offline manager for herd, breeding, health and money, so simple that anyone can use it. | Expo · React Native · SQLite |
+| 🌅 | **Daytide** | Your whole day, beautifully planned: nutrition, training and habits together in one multi-lingual app. | Expo · Skia · Reanimated · Drizzle |
+| 🏋️ | **Cut Tracker** | A personal coach for diet, training and health that adapts to any plan you give it, without touching a line of code. | Expo · SQLite · Google Drive |
 
 <sub>Projects without links are private for now.</sub>
 
