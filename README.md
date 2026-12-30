@@ -20,6 +20,7 @@
 | | Project | What it is | Stack |
 |---|---|---|---|
 | 🎼 | **[Maestro](https://github.com/UbaiAmmuneh/maestro)** | Tiered multi-agent orchestration for Claude Code: the expensive model plans and verifies, cheaper models do the work. | Claude Code plugin |
+| ♟️ | **[Tabiya](https://github.com/UbaiAmmuneh/tabiya)** | An offline chess teacher for iOS and Android: 54 opening courses with the reason behind every move, 20 bot levels, 121 lessons and 99,586 puzzles. | Flutter · Stockfish · Maia · SQLite |
 | 🐾 | **Furrminal** | Desktop pets that watch your Claude Code sessions and react live as they think, work, finish or get stuck. | Swift · AppKit · SwiftUI |
 | 🐑 | **Raai · راعي** | An offline, Arabic-first sheep farm manager built for farmers with little phone experience: herd, breeding, health, money. | Expo · React Native · SQLite |
 | 🌅 | **Daytide** | Nutrition, training and habit planning app for iOS and Android, in English and Arabic. | Expo · Skia · Reanimated · Drizzle |
