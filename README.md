@@ -23,7 +23,7 @@
 | ♟️ | **[Tabiya](https://github.com/UbaiAmmuneh/tabiya)** | A complete chess academy in your pocket, fully offline: rich opening courses that explain every move, bots for every level, and a colossal library of lessons and puzzles. | Flutter · Stockfish · Maia · SQLite |
 | 🐾 | **Furrminal** | Desktop pets that bring your coding sessions to life, reacting in real time as your AI agents think, work, finish or get stuck. | Swift · AppKit · SwiftUI |
 | 🐑 | **Raai** | An entire farm run from one phone: a multi-lingual, fully offline manager for herd, breeding, health and money, so simple that anyone can use it. | Expo · React Native · SQLite |
-| 🌅 | **Daytide** | Your whole day, beautifully planned: nutrition, training and habits together in one multi-lingual app. | Expo · Skia · Reanimated · Drizzle |
+| 🌅 | **Daytide** | Your whole day, beautifully planned: nutrition, training and habits together in one multi-lingual app. | Expo · Skia · Reanimated · Drizzle · Supabase · Cloudflare |
 | 🏋️ | **Cut Tracker** | A personal coach for diet, training and health that adapts to any plan you give it, without touching a line of code. | Expo · SQLite · Google Drive |
 
 <sub>Projects without links are private for now.</sub>
